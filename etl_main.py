@@ -262,6 +262,7 @@ def main():
             email,
             fecha_creacion,
             activo,
+            riesgo_crediticio,
             categoria
         FROM usuarios
         WHERE fecha_creacion >= ?
